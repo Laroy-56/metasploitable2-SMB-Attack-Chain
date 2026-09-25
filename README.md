@@ -115,7 +115,7 @@ I then launched the metasploit framework to get more information about the explo
 
 # PRECAUTIONS TO BE TAKEN AGAINST THE SPECIFIED ATTACK
 
-* close un used ports
+* close ports that aren't being used
 
 * update software regulary
 
