@@ -113,7 +113,7 @@ I then launched the metasploit framework to get more information about the explo
 
  * I had all administrative priviledges
 
-# PRECAUTIONS TO BE TAKEN AGAINST THIS 
+# PRECAUTIONS TO BE TAKEN AGAINST THE SPECIFIED ATTACK
 
 * close un used ports
 
