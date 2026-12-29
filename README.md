@@ -107,7 +107,8 @@ An exploit title named samba 3.0.20 < 3.0.25 rc 3 - username map script command 
 
 I then launched the metasploit framework to get more information about the exploit .
 
-<img width="1370" height="544" alt="2026-12-29 13_08_04-Kali VM on ELITEBOOK - Virtual Machine Connection_5" src="https://github.com/user-attachments/assets/aedb56df-9c04-4f9b-8258-37846fae15dc" />
+<img width="1073" height="215" alt="2026-12-29 13_06_16-Kali VM on ELITEBOOK - Virtual Machine Connection_4" src="https://github.com/user-attachments/assets/322123f7-b221-4996-9784-cfb98c3efa08" />
+
 
 
 * msfconsole
@@ -128,7 +129,8 @@ I then launched the metasploit framework to get more information about the explo
 
 * The exploit successfully run and a meterpreter session was started
 
-<img width="1370" height="544" alt="2026-12-29 13_08_04-Kali VM on ELITEBOOK - Virtual Machine Connection_5" src="https://github.com/user-attachments/assets/10efb669-0099-44fa-b54f-122550fb2157" />
+<img width="1370" height="544" alt="2026-12-29 13_08_04-Kali VM on ELITEBOOK - Virtual Machine Connection_5" src="https://github.com/user-attachments/assets/ac01b3d8-3b5c-40e9-a1a5-e7f9fa0da832" />
+
 
 
 
