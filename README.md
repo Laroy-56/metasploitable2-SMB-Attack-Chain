@@ -73,6 +73,14 @@ This meant I could then test the smb with the smbclient tool since a guest accou
 
 (smbclient -L //<target-ip>/ -N)
 
+<img width="846" height="319" alt="2026-12-29 13_02_55-Kali VM on ELITEBOOK - Virtual Machine Connection_3" src="https://github.com/user-attachments/assets/6f498e1e-b76d-4b81-8980-c066a155deed" />
+
+
+
+
+
+
+
 * Results :
 
   * sharename -print$  Type - Disk  Comment - Printer Drivers
