@@ -33,6 +33,24 @@ After a successful ping with 0% packet loss nmap [network mapper] was then used 
 
 (nmap -p139,445 -sV -sC <target-ip>)
 
+
+
+
+
+<img width="831" height="381" alt="2026-12-27 17_33_17-Kali VM on ELITEBOOK - Virtual Machine Connection_2" src="https://github.com/user-attachments/assets/468c9cd3-dfbd-4a2c-8f06-d1e9ce38b629" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 * Results
 
 * Port - 139/tcp State - open Service - netbios - ssn Version - Samba smbd 3.x - 4.x
